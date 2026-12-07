@@ -1,4 +1,4 @@
-const base = '/api';
+const base = import.meta.env.VITE_API_URL || '/api';
 
 async function request(path, { method = 'GET', body, form } = {}) {
   const headers = {};
