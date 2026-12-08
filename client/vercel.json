@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/uploads/:path*", "destination": "https://civicconnect-ncro.onrender.com/uploads/:path*" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
